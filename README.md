@@ -12,9 +12,9 @@ Analyzed retail sales data across 15 European countries for 2019–2020. Cleaned
 | File | Description |
 |------|-------------|
 | `Sales-Export_2019-2020.csv` | Raw sales data |
-| `clean_sales_data.py` | Data cleaning and transformation using Pandas |
-| `sales_analysis_queries.sql` | SQL queries for KPI analysis |
-| `sales_cleaned.csv` | Cleaned dataset ready for analysis |
+| `clean-sales-data.py` | Data cleaning and transformation using Pandas |
+| `sales-analysis-queries.sql` | SQL queries for KPI analysis |
+| `sales-cleaned.csv` | Cleaned dataset ready for analysis |
 
 ## Key Insights
 - Total Revenue: €113.3M across 1,000 orders
